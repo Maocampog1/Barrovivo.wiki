@@ -1,7 +1,8 @@
 <h1>Entregable</h1>
 
 <h2>1. Logo del equipo</h2>
-<p>Aquí se debe insertar la imagen del logo del equipo.</p>
+<img width="318" height="143" alt="Captura de pantalla 2025-08-17 180736" src="https://github.com/user-attachments/assets/0d8e73a3-2d01-4151-ab76-7624f3b5e571" />
+
 
 <h2>2. Modelo Verbal Definitivo</h2>
 <p>Aquí se debe colocar la descripción final del modelo verbal del proyecto.</p>

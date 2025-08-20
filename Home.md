@@ -1,4 +1,4 @@
-<h1>Barro Vivo</h1>
+<h1>BARROVIVO</h1>
 
 <p>
 <strong>Barro Vivo</strong> es una aplicación web desarrollada en Django que 

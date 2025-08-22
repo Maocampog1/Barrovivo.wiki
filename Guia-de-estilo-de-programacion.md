@@ -39,7 +39,6 @@ Esta guía busca que todo el equipo programe de forma simple, consistente y en e
 * Usar los nombres definidos en el **diagrama de clases**.
 
 ---
-¡Claro! Aquí va la versión corregida y más clara, en **Markdown**, y te aclaro **qué sí comentar**:
 
 ## 4) Comentarios
 

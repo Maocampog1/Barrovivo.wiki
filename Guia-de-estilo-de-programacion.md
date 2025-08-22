@@ -27,7 +27,7 @@ Esta guía busca que todo el equipo programe de forma simple, consistente y en e
   * `urls.py` → rutas propias.
   * `forms.py` → solo si se necesitan formularios.
   * `templates/` → HTML propios de la app.
-  * `static/` → imágenes/CSS/JS propios de la app (nombres descriptivos).
+  
 
 ---
 

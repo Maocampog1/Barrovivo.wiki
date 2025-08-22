@@ -39,22 +39,35 @@ Esta guía busca que todo el equipo programe de forma simple, consistente y en e
 * Usar los nombres definidos en el **diagrama de clases**.
 
 ---
+¡Claro! Aquí va la versión corregida y más clara, en **Markdown**, y te aclaro **qué sí comentar**:
 
 ## 4) Comentarios
 
-* Comentar el código, pero no saturarlo.
-* Explicar **el porqué**, no repetir lo obvio.
-* Cada clase o función debe llevar autor y propósito:
+* Comentar el código, pero **no saturarlo**.
+* Explicar **el porqué** cuando no sea obvio (no repetir lo que ya dice el código).
+* **Siempre** documentar **clases** y **funciones públicas** (autor y propósito).
+* También se pueden comentar **bloques importantes** de lógica (reglas de negocio, cálculos no triviales, validaciones clave).
+* Evitar comentarios de una sola palabra o párrafos larguísimos.
+
+#### Ejemplo recomendado
 
 ```python
-# Autor: Maria Alejandra Ocampo — Fecha: 2025-08-22
-# Propósito: Calcula el total del carrito aplicando las reglas de negocio actuales.
-def calcular_total(carrito):
-    total = 0
-    for item in carrito:
-        total += item.precio * item.cantidad
-    return total
+# Autor: Maria Alejandra Ocampo 
+class CarritoServicio:
+    """Servicio de dominio para operaciones del carrito."""
+
+    def calcular_total(self, carrito):
+        """Calcula el total del carrito con las reglas de negocio actuales."""
+        total = 0
+
+        # multiplicamos precio * cantidad por cada ítem
+        # porque el precio puede variar según promociones aplicadas previamente.
+        for item in carrito:
+            total += item.precio * item.cantidad
+
+        return total
 ```
+
 
 ---
 

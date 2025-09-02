@@ -4,6 +4,10 @@
 <img width="318" height="143" alt="Captura de pantalla 2025-08-17 180736" src="https://github.com/user-attachments/assets/0d8e73a3-2d01-4151-ab76-7624f3b5e571" />
 
 
+### Identidad 
+El logo de **Barro Vivo** fue diseñado con un **jarrón decorado con una pintura tradicional del Carmen de Viboral**, un símbolo que representa directamente la tradición ceramista del municipio. El nombre **“Barro Vivo”** tiene un doble sentido: por un lado, hace referencia a “Viboral”, y por otro, transmite la idea de que el barro cobra vida gracias a las manos artesanas que lo moldean.
+
+
 <h2>2. Modelo Verbal Definitivo</h2>
 <p>Barro Vivo es un proyecto académico que simula la creación de un comercio virtual para la venta de cerámica artesanal elaborada en el municipio de El Carmen de Viboral, Antioquia. La idea surge porque actualmente solo las dos marcas más reconocidas Renacer y Viborál Cerámica cuentan con páginas web, mientras que otros talleres y locales más pequeños no tienen presencia digital.
 

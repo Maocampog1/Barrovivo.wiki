@@ -5,7 +5,16 @@
 
 
 <h2>2. Modelo Verbal Definitivo</h2>
-<p>Aquí se debe colocar la descripción final del modelo verbal del proyecto.</p>
+<p>**Barro Vivo** es un proyecto académico que simula la creación de un comercio virtual para la venta de cerámica artesanal elaborada en el municipio de El Carmen de Viboral, Antioquia. La idea surge porque actualmente solo las dos marcas más reconocidas —**Renacer** y **Viborál Cerámica**— cuentan con páginas web, mientras que otros talleres y locales más pequeños no tienen presencia digital.
+
+El propósito de este software es servir como una propuesta a la medida para un negocio local ficticio, llamado “Barro Vivo”, con el fin de mostrar cómo sería una plataforma de comercio electrónico adaptada a las necesidades de estos artesanos. La aplicación web permitirá que los usuarios puedan **explorar, seleccionar y simular la compra** de piezas como platos, pocillos y juegos de vajilla, elaborados en el municipio.
+
+El alcance del proyecto contempla el desarrollo de una aplicación que muestre los productos y gestione el proceso de compra en línea de manera simulada. Los actores principales son:
+
+* **Usuario**: navega en el catálogo y realiza pedidos simulados.
+* **Administrador**: gestiona el catálogo, los pedidos y la administración general del sistema.
+
+El beneficio de esta propuesta radica en que **visibiliza el patrimonio artesanal del Carmen de Viboral** y plantea una solución tecnológica que podría ser implementada por negocios locales que aún no tienen acceso a un canal digital. Así, aunque Barro Vivo no es una empresa real, este proyecto académico contribuye a imaginar cómo la tradición ceramista de la región puede preservarse y difundirse a través del comercio electrónico.</p>
 
 <h2>3. Diagrama de Clases</h2>
 <p>Aquí se debe insertar el diagrama de clases con su respectiva explicación.</p>

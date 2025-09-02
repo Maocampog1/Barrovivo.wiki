@@ -18,6 +18,6 @@ artesanal de la región.
 <h2>Páginas del Wiki</h2>
 <ul>
   <li><a href="Entregable">Entregable</a></li>
-  <li><a href="Guia-de-estilo-de-programacion">Guía de estilo de programación</a></li>
+  <li><a href="Guía-de-estilos-de-programación">Guía de estilo de programación</a></li>
   <li><a href="Reglas-de-programacion">Reglas de programación</a></li>
 </ul>

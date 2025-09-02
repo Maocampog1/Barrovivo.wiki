@@ -1,6 +1,6 @@
 
 
-# Guía de Estilo de Programación — BARROVIVO
+# Guía de Estilo de Programación BARROVIVO
 
 Esta guía busca que todo el equipo programe de forma simple, consistente y en español. Se basa en nuestro diagrama de clases, en Django y en Bootstrap para el diseño.
 

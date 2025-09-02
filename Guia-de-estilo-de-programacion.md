@@ -126,7 +126,55 @@ Formato: `tipo: descripción breve`
 
 ---
 
-## 12) Principios
+## 12) Identidad Visual (UI)
+
+### Fuente
+
+**Montserrat** (Google Fonts). Ya está enlazada en `base.html`.
+
+```html
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+```
+
+### Íconos
+
+**Bootstrap Icons** vía CDN (ya en `base.html`).
+
+```html
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+```
+
+### Paleta de colores (definida en `static/tema.css`)
+
+* **Primario (marca):** `#EF6E3A`
+
+  * Botones principales, enlaces activos, foco.
+* **Crema de fondo (mini-cards y login):** `#FEF8EC`
+* **Hover gris suave:** `#D9D9D9`
+
+**Uso:**
+
+* Botón principal `.btn-bv` y `.btn-primary` mapeados a `#EF6E3A` (hover y active más oscuros).
+* Inputs y focus: borde/sombra en tono primario.
+* Mensajes (alerts): gradientes suaves (ver `tema.css`).
+
+### Componentes clave
+
+* **Navbar** con fondo `#FEF8EC` y logo en `multimedia/logo.png`.
+* **Cards de producto** con mini-card inferior en `#FEF8EC`.
+* **Botón “Añadir al carrito”**: `.btn-bv` (naranja marca).
+* **Favoritos (corazón)**: Bootstrap Icons con estados normal/activo.
+
+### Tonos y tamaño de texto (sugerido)
+
+* **Títulos:** Montserrat `600–700`
+* **Texto base:** Montserrat `400–500`
+* **Espaciado:** bordes redondeados `12px` y sombras suaves (ya en `tema.css`).
+
+
+---
+
+## 13) Principios
 
 * Aplicar **DRY** (Don’t Repeat Yourself → no repetir código).
 * Simplicidad sobre complejidad: lo más claro posible.

@@ -20,4 +20,5 @@ artesanal de la región.
   <li><a href="Entregable">Entregable</a></li>
   <li><a href="Guía-de-estilos-de-programación">Guía de estilo de programación</a></li>
   <li><a href="Reglas-de-programacion">Reglas de programación</a></li>
+  <li><a href="Manual-de-marca">Manual de marca</a></li>
 </ul>

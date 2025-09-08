@@ -26,6 +26,7 @@ El beneficio de esta propuesta radica en que **visibiliza el patrimonio artesana
 
 
 <h2>4. Diagrama de Arquitectura</h2>
-![AWS Cloud Architecture](https://github.com/user-attachments/assets/762766f2-eb74-422a-b294-31c1f622071f)
+![AWS Cloud Architecture](https://github.com/user-attachments/assets/2218039e-98f8-4c83-a9d8-4c2d308a09cf)
+
 
 El diagrama muestra la arquitectura en tres capas de BarroVivo: el usuario accede desde un navegador web, donde se renderiza el frontend construido con HTML, CSS y Bootstrap para la interfaz visual; esas peticiones viajan al backend, implementado en Python con Django, que contiene la lógica de negocio (autenticación, manejo de productos, carrito, pedidos, facturas) y se comunica con la base de datos (en este caso SQLite) para guardar y consultar la información, devolviendo la respuesta al navegador para que el usuario interactúe de forma fluida.

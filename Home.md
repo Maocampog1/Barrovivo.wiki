@@ -21,4 +21,6 @@ artesanal de la región.
   <li><a href="Guía-de-estilos-de-programación">Guía de estilo de programación</a></li>
   <li><a href="Reglas-de-programacion">Reglas de programación</a></li>
   <li><a href="Manual-de-marca">Manual de marca</a></li>
+  <li><a href="Funcionalidades-interesantes">Funcionalidades interesantes</a></li>
+
 </ul>

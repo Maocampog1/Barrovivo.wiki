@@ -22,5 +22,5 @@ artesanal de la región.
   <li><a href="Reglas-de-programacion">Reglas de programación</a></li>
   <li><a href="Manual-de-marca">Manual de marca</a></li>
   <li><a href="Funcionalidades-interesantes">Funcionalidades interesantes</a></li>
-
+  <li><a href="Pantallazos">Pantallazos</a></li>
 </ul>

@@ -21,8 +21,11 @@ El alcance del proyecto contempla el desarrollo de una aplicación que muestre l
 El beneficio de esta propuesta radica en que **visibiliza el patrimonio artesanal del Carmen de Viboral** y plantea una solución tecnológica que podría ser implementada por negocios locales que aún no tienen acceso a un canal digital. Así, aunque Barro Vivo no es una empresa real, este proyecto académico contribuye a imaginar cómo la tradición ceramista de la región puede preservarse y difundirse a través del comercio electrónico.</p>
 
 <h2>3. Diagrama de Clases</h2>
-<p>Aquí se debe insertar el diagrama de clases con su respectiva explicación.</p>
-<img width="1004" height="1054" alt="UML Class Diagram Example_ Sales Order System (6)" src="https://github.com/user-attachments/assets/aa147fd6-843f-43ac-b78d-f843b96b938b" />
+<img
+  src="https://github.com/user-attachments/assets/db27f23a-c241-4e12-87d1-db21763d18be"
+  alt="UML Class Diagram Example: Sales Order System"
+/>
+
 
 
 <h2>4. Diagrama de Arquitectura</h2>

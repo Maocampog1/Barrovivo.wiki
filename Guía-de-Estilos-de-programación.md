@@ -98,7 +98,7 @@ class CarritoServicio:
 ## 9) Migraciones y base de datos
 
 * Cada cambio en modelos ⇒ nueva migración.
-* No modificar migraciones aplicadas, solo crear nuevas.
+
 
 ---
 

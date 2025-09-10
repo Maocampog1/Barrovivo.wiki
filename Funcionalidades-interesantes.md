@@ -3,12 +3,12 @@
 
 * **Favoritos**
   Permite guardar piezas de cerámica que te gustan para verlas después. Esta sección hace la app más atractiva y dinámica: no es solo comprar, también puedes crear tu propia lista de favoritos y volver a ella cuando quieras.
-<img width="1546" height="808" alt="image" src="https://github.com/user-attachments/assets/60bf48db-ba3f-4fa1-804f-3494cad4c872" />
+<img width="1546" height="600" alt="image" src="https://github.com/user-attachments/assets/60bf48db-ba3f-4fa1-804f-3494cad4c872" />
 
 
 * **Ordenar por más/menos vendidos**
   El orden por popularidad (más vendidos / menos vendidos) ayuda a descubrir qué vajillas, platos o pocillos son los favoritos de otros usuarios. Si tienes indecisión, puedes guiarte por los “best sellers” y elegir con mayor confianza.
-<img width="574" height="641" alt="image" src="https://github.com/user-attachments/assets/7ae978c9-c9a3-4cc6-9288-b228a5ee75de" />
+<img width="574" height="600" alt="image" src="https://github.com/user-attachments/assets/7ae978c9-c9a3-4cc6-9288-b228a5ee75de" />
 
 * **Filtros de precio**
   Filtrar por rango de precios te da claridad según tu presupuesto. Si buscas algo económico o quieres comparar calidades y costos, este filtro te permite encontrar rápidamente las piezas que mejor se ajustan a tu bolsillo.

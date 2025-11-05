@@ -62,3 +62,4 @@ http://54.221.172.76/productos/api/productos-en-stock/
 }
 
 ````
+<img width="1280" height="690" alt="image" src="https://github.com/user-attachments/assets/2856ed76-fc34-43cd-add4-a60273cc2b2d" />
